@@ -404,7 +404,9 @@ enum PlayerProp
     ColoredPlayerName = 30,     # Read (string)
     ColoredPlayerName2 = 31     # Read (string)
     CurrentAPM = 32,            # Read (int)
-    AverageAPM = 33             # Read (int)
+    AverageAPM = 33,            # Read (int)
+    PingMs = 34,                # Read (int)
+    SimUpdateTimeMs = 35        # Read (int)
 }
 ```
 
