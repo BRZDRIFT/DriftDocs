@@ -882,6 +882,7 @@ table params = {
     string m_friendlyName,
     string m_description,
     bool m_bHasHealth,
+    HatType m_hat,
     int m_maxHealth,
     float m_maxSpeed,
     int m_baseArmor,
@@ -1002,6 +1003,25 @@ string gx_map_init_copy_ud(string name, string newName)
 - `newName` must begin with `User_`
 - `newName` must not already be a unit data
 - `name` must be an existing unit data
+## gx_override_ud_props
+```sq
+void gx_override_ud_props(string ud, int playerID, table params)
+```
+
+```sq
+table params = {
+    string m_friendlyName,
+    HatType m_hat,
+    int m_buildTime,
+    int m_gemstoneCost,
+    int m_fungusCost
+}
+```
+
+- This function can only be called in `gx_sim_init` and `gx_sim_update` stages
+- This function is a no-op if called during `gx_map_init` stage
+- All of the values in params can be assigned `null` to revert
+- Setting `playerID` to `0` will apply overrides to all players
 ## gx_ud_exists
 ```sq
 bool gx_ud_exists(string ud)
@@ -1871,6 +1891,7 @@ table params = {
 }
 ```
 
+- Allowed in both gx_map_init and gx_sim_* stages
 ## gx_paint_terrain
 ```sq
 void gx_paint_terrain(table params)
@@ -1886,6 +1907,7 @@ table params = {
 ```
 
 - only one of `m_location` or `m_aabr` should be set.
+- Allowed in both gx_map_init and gx_sim_* stages
 ## gx_clear_resource_ui_items
 ```sq
 void gx_clear_resource_ui_items(table params = {})
@@ -2032,6 +2054,12 @@ void gx_callback_player_research_brute_health(int playerID, string researchName,
 ```
 
 - Default callback that is used when "BruteArmorUpgrade" is researched
+## gx_callback_player_research_brute_spinner_hat
+```sq
+void gx_callback_player_research_brute_spinner_hat(int playerID, string researchName, int researchLevel)
+```
+
+- Default callback that is used when "SpinnerHat" is researched
 ## gx_is_event_queue_empty
 ```sq
 void gx_is_event_queue_empty()

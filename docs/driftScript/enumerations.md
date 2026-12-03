@@ -2,6 +2,18 @@
     Do not rely on enum values staying the same!  
     Always use the fully qualified name. i.e. `Race.Human`, not `1`!
 
+## HatType
+```sq
+enum HatType
+{
+    Invalid = "",
+    SpinnerHat = "SpinnerHat",
+    Fedora = "FedoraHat",
+    SantaHat = "SantaHat"
+}
+```
+
+
 ## ObjectiveStatus
 ```sq
 enum ObjectiveStatus
@@ -310,7 +322,7 @@ enum UnitProp
     Tag = 14,                       # Read-Write (string)
     PlayerID = 15,                  # Read-Write (int)
     ForceGhostMode = 16,            # Read-Write (bool)
-    FriendlyName = 17,              # Read-Write (string)
+    FriendlyName = 17,              # Read-Write-Nullable (string)
     ForceInvulnerable = 18,         # Read-Write (bool)
     LookAtDirection = 19,           # Read-Write (Vec2)
     DriftMode = 20,                 # Read-Write (bool)
@@ -319,7 +331,8 @@ enum UnitProp
     IsSpeechBubbleActive = 23,      # Read (bool)
     Position = 24,                  # Read-Write (Vec2)
     LockUnitToJeep = 25,            # Read-Write (bool)
-    QuadDamageTicksRemaining = 26   # Read-Write (int)
+    QuadDamageTicksRemaining = 26,  # Read-Write (int)
+    Hat = 27                        # Read-Write-Nullable (string)
 }
 ```
 
