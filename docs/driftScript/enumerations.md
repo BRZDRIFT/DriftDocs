@@ -24,8 +24,7 @@ enum ShoeType
     Invalid = "",
     ElfShoes = "ElfShoes",
     ReindeerSlippers = "ReindeerSlippers",
-    FiendShoes = "FiendShoes",
-
+    FiendShoes = "FiendShoes"
 }
 ```
 
