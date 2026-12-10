@@ -8,8 +8,24 @@ enum HatType
 {
     Invalid = "",
     SpinnerHat = "SpinnerHat",
-    Fedora = "FedoraHat",
-    SantaHat = "SantaHat"
+    Fedora = "Fedora",
+    SantaHat = "SantaHat",
+    BearHat = "BearHat",
+    Kippah = "Kippah",
+    Star = "Star"
+}
+```
+
+
+## ShoeType
+```sq
+enum ShoeType
+{
+    Invalid = "",
+    ElfShoes = "ElfShoes",
+    ReindeerSlippers = "ReindeerSlippers",
+    FiendShoes = "FiendShoes",
+
 }
 ```
 
@@ -332,7 +348,8 @@ enum UnitProp
     Position = 24,                  # Read-Write (Vec2)
     LockUnitToJeep = 25,            # Read-Write (bool)
     QuadDamageTicksRemaining = 26,  # Read-Write (int)
-    Hat = 27                        # Read-Write-Nullable (string)
+    Hat = 27,                       # Read-Write-Nullable (HatType)
+    Shoes = 28                      # Read-Write-Nullable (ShoeType)
 }
 ```
 
