@@ -6,13 +6,13 @@
 ```sq
 enum HatType
 {
-    Invalid = "",
-    SpinnerHat = "SpinnerHat",
-    Fedora = "Fedora",
-    SantaHat = "SantaHat",
-    BearHat = "BearHat",
-    Kippah = "Kippah",
-    Star = "Star"
+    Invalid = 0,    # no hat
+    SpinnerHat = 1,
+    Fedora = 2,
+    SantaHat = 3,
+    BearHat = 4,
+    Kippah = 5,
+    Star = 6
 }
 ```
 
@@ -21,10 +21,10 @@ enum HatType
 ```sq
 enum ShoeType
 {
-    Invalid = "",
-    ElfShoes = "ElfShoes",
-    ReindeerSlippers = "ReindeerSlippers",
-    FiendShoes = "FiendShoes"
+    Invalid = 0,    # no shoes
+    ElfShoes = 1,
+    ReindeerSlippers = 2,
+    FiendShoes = 3
 }
 ```
 
