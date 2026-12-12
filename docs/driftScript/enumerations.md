@@ -12,7 +12,10 @@ enum HatType
     SantaHat = 3,
     BearHat = 4,
     Kippah = 5,
-    Star = 6
+    Star = 6,
+    Antlers = 7,
+    ElfHat = 8,
+    HairBow = 9
 }
 ```
 
