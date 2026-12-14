@@ -996,6 +996,7 @@ AuraTable {
 - Feel free to request `BRZDRIFT` to add more modifiable properties
 - Setting either `m_fungusHarvestAmount` or `m_gemstoneHarvestAmount` will enable harvesting (unless `m_bDisableHarvest` is `true`)
     - Note: Allowing harvesting will change attack priority and few other things
+- parameters in `params` can be assigned `null` to revert to original
 ## gx_map_init_copy_ud
 ```sq
 string gx_map_init_copy_ud(string name, string newName)
@@ -2101,17 +2102,25 @@ mixed gx_get_unit_prop(UnitProp prop, int unitID)
 ```
 
 
-## gx_set_unit_prop
+## 
+```sq
+gx_set_unit_prop (2 overloads)
+```
+
 ```sq
 void gx_set_unit_prop(UnitProp prop, int unitID, mixed val)
+void gx_set_unit_prop(UnitProp prop, int unitIDs[], mixed val)
 ```
 
+## 
+```sq
+gx_add_unit_prop (2 overloads)
+```
 
-## gx_add_unit_prop
 ```sq
 void gx_add_unit_prop(UnitProp prop, int unitID, mixed val)
+void gx_add_unit_prop(UnitProp prop, int unitIDs[], mixed val)
 ```
-
 
 ## gx_get_ud_prop
 ```sq
@@ -2119,9 +2128,14 @@ mixed gx_get_ud_prop(UdProp prop, string udName)
 ```
 
 - Get unit data property
-## gx_set_ud_prop
+## 
+```sq
+gx_set_ud_prop (2 overloads)
+```
+
 ```sq
 void gx_set_ud_prop(UdProp prop, string udName, mixed val)
+void gx_set_ud_prop(UdProp prop, string udNames[], mixed val)
 ```
 
 - Set unit data property
@@ -2131,11 +2145,15 @@ mixed gx_get_location_prop(LocationProp prop, string locationName)
 ```
 
 
-## gx_set_location_prop
+## 
 ```sq
-void gx_set_location_prop(LocationProp prop, string locationName, mixed val)
+gx_set_location_prop (2 overloads)
 ```
 
+```sq
+void gx_set_location_prop(LocationProp prop, string locationName, mixed val)
+void gx_set_location_prop(LocationProp prop, string locationNames[], mixed val)
+```
 
 ## gx_get_player_prop
 ```sq
@@ -2143,17 +2161,25 @@ mixed gx_get_player_prop(PlayerProp prop, int playerID)
 ```
 
 
-## gx_set_player_prop
+## 
+```sq
+gx_set_player_prop (2 overloads)
+```
+
 ```sq
 void gx_set_player_prop(PlayerProp prop, int playerID, mixed val)
+void gx_set_player_prop(PlayerProp prop, int playerIDs[], mixed val)
 ```
 
+## 
+```sq
+gx_add_player_prop (2 overloads)
+```
 
-## gx_add_player_prop
 ```sq
 void gx_add_player_prop(PlayerProp prop, int playerID, mixed val)
+void gx_add_player_prop(PlayerProp prop, int playerIDs[], mixed val)
 ```
-
 
 ## gx_get_decal_prop
 ```sq
@@ -2161,11 +2187,15 @@ mixed gx_get_decal_prop(DecalProp prop, int decalID)
 ```
 
 
-## gx_set_decal_prop
+## 
 ```sq
-void gx_set_decal_prop(DecalProp prop, int decalID, mixed val)
+gx_set_decal_prop (2 overloads)
 ```
 
+```sq
+void gx_set_decal_prop(DecalProp prop, int decalID, mixed val)
+void gx_set_decal_prop(DecalProp prop, int decalIDs[], mixed val)
+```
 
 ## gx_get_force_prop
 ```sq
@@ -2173,17 +2203,25 @@ mixed gx_get_force_prop(ForceProp prop, int forceID)
 ```
 
 
-## gx_set_force_prop
+## 
+```sq
+gx_set_force_prop (2 overloads)
+```
+
 ```sq
 void gx_set_force_prop(ForceProp prop, int forceID, mixed val)
+void gx_set_force_prop(ForceProp prop, int forceIDs[], mixed val)
 ```
 
+## 
+```sq
+gx_add_force_prop (2 overloads)
+```
 
-## gx_add_force_prop
 ```sq
 void gx_add_force_prop(ForceProp prop, int forceID, mixed val)
+void gx_add_force_prop(ForceProp prop, int forceIDs[], mixed val)
 ```
-
 
 ## gx_is_map_init
 ```sq
@@ -2398,7 +2436,7 @@ mixed suspend(mixed val, ...)
 ```
 
 ```sq
-array.len()
+int array.len()
 array.append(val)
 array.extend(array)
 array.empty()
@@ -2415,7 +2453,7 @@ array.weakref()
 array.tostring()
 array.clear()
 array.map(func(item_value, [item_index], [array_ref]))
-array.apply(func([item_value, [item_index], [array_ref]))
+array.apply(func(item_value, [item_index], [array_ref]))
 array.reduce(func(prevval, curval)[, initializer])
 array.filter(func(index, val))
 array.find(value)
@@ -2470,6 +2508,20 @@ mixed clamp(mixed value, mixed minValue, mixed maxValue)
 ```
 
 - clamps val to be between `min` and `max`
+## wrap
+```sq
+mixed wrap(mixed value, mixed minValue, mixed maxValue)
+```
+
+- wraps `val` between interval [`min`, `max`)
+```sq
+# Examples:
+wrap(10, 0, 6)      # returns 4
+wrap(5, 0, 6)       # returns 5
+wrap(-2, 0, 6)      # returns 4
+wrap(6, 0, 6)       # returns 0
+```
+
 ## pow
 ```sq
 float pow(float val, int exponent)
@@ -2482,13 +2534,13 @@ float pow(float val, int exponent)
 ```
 
 ```sq
-table.len()
-table.empty()
-table.tostring()
-table.clear()
-table.filter(func(key, val))
-table.keys()
-table.values()
+int .len()
+bool .empty()
+string .tostring()
+void .clear()
+void .filter(func(key, val))
+object[] .keys()
+object[] .values()
 
 # delete item:
 delete table[key]
@@ -2506,20 +2558,21 @@ string string(text = "")
 ```
 
 ```sq
-string.len()
-string.empty()
-string.tointeger([base])
-string.tofloat()
-string.tostring()
-string.replace(search, replace)
-string.contains(search)
-string.startswith(search)
-string.endswith(search)
-string.split(sep)
-string.tolower()
-string.toupper()
-string.normalchars()
-string.weakref()
+int .len()
+bool .empty()
+int .tointeger([base])
+float .tofloat()
+string .tostring()
+string .replace(search, replace)
+bool .contains(search)
+bool .startswith(search)
+bool .endswith(search)
+string[] .split(sep)
+string .tolower()
+string .toupper()
+string .normalchars()
+string[] .normalchars_array()
+weakref .weakref()
 ```
 
 ## print_debug
