@@ -34,6 +34,7 @@ enum KeyboardKey
     Y = 'Y',
     Z = 'Z',
     Space = 0x20,
+    Escape = 0x1B
 }
 ```
 
