@@ -2,6 +2,42 @@
     Do not rely on enum values staying the same!  
     Always use the fully qualified name. i.e. `Race.Human`, not `1`!
 
+## KeyboardKey
+```sq
+enum KeyboardKey
+{
+    Invalid = 0,
+    A = 'A',
+    B = 'B',
+    C = 'C',
+    D = 'D',
+    E = 'E',
+    F = 'F',
+    G = 'G',
+    H = 'H',
+    I = 'I',
+    J = 'J',
+    K = 'K',
+    L = 'L',
+    M = 'M',
+    N = 'N',
+    O = 'O',
+    P = 'P',
+    Q = 'Q',
+    R = 'R',
+    S = 'S',
+    T = 'T',
+    U = 'U',
+    V = 'V',
+    W = 'W',
+    X = 'X',
+    Y = 'Y',
+    Z = 'Z',
+    Space = 0x20,
+}
+```
+
+
 ## HatType
 ```sq
 enum HatType
