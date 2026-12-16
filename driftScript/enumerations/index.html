@@ -72,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#keyboardkey" class="md-skip">
+        <a href="#inputbutton" class="md-skip">
           Skip to content
         </a>
       
@@ -1255,9 +1255,9 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#keyboardkey" class="md-nav__link">
+  <a href="#inputbutton" class="md-nav__link">
     <span class="md-ellipsis">
-      KeyboardKey
+      InputButton
     </span>
   </a>
   
@@ -1797,9 +1797,9 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#keyboardkey" class="md-nav__link">
+  <a href="#inputbutton" class="md-nav__link">
     <span class="md-ellipsis">
-      KeyboardKey
+      InputButton
     </span>
   </a>
   
@@ -2161,8 +2161,8 @@
 <p>Do not rely on enum values staying the same!<br />
 Always use the fully qualified name. i.e. <code>Race.Human</code>, not <code>1</code>!</p>
 </div>
-<h2 id="keyboardkey">KeyboardKey</h2>
-<div class="language-sq highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">enum</span><span class="w"> </span><span class="nc">KeyboardKey</span>
+<h2 id="inputbutton">InputButton</h2>
+<div class="language-sq highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">enum</span><span class="w"> </span><span class="nc">InputButton</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="p">{</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="n">Invalid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x0</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="n">Tab</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x09</span><span class="p">,</span>
@@ -2264,8 +2264,10 @@ Always use the fully qualified name. i.e. <code>Race.Human</code>, not <code>1</
 </span><span id="__span-0-100"><a id="__codelineno-0-100" name="__codelineno-0-100" href="#__codelineno-0-100"></a><span class="w">    </span><span class="n">NumPadEnter</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x00010001</span><span class="p">,</span>
 </span><span id="__span-0-101"><a id="__codelineno-0-101" name="__codelineno-0-101" href="#__codelineno-0-101"></a><span class="w">    </span><span class="n">XMouseButton1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x10000001</span><span class="p">,</span><span class="w">     </span><span class="c1"># Mouse Side Button 1 (MB4)</span>
 </span><span id="__span-0-102"><a id="__codelineno-0-102" name="__codelineno-0-102" href="#__codelineno-0-102"></a><span class="w">    </span><span class="n">XMouseButton2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x10000002</span><span class="p">,</span><span class="w">     </span><span class="c1"># Mouse Side Button 2 (MB5)</span>
-</span><span id="__span-0-103"><a id="__codelineno-0-103" name="__codelineno-0-103" href="#__codelineno-0-103"></a><span class="w">    </span><span class="n">MouseButtonMiddle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x10000003</span><span class="w">  </span><span class="c1"># Mouse Middle Button (MB3)</span>
-</span><span id="__span-0-104"><a id="__codelineno-0-104" name="__codelineno-0-104" href="#__codelineno-0-104"></a><span class="p">}</span>
+</span><span id="__span-0-103"><a id="__codelineno-0-103" name="__codelineno-0-103" href="#__codelineno-0-103"></a><span class="w">    </span><span class="n">MouseButtonMiddle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x10000003</span><span class="p">,</span><span class="w"> </span><span class="c1"># Mouse Middle Button (MB3)</span>
+</span><span id="__span-0-104"><a id="__codelineno-0-104" name="__codelineno-0-104" href="#__codelineno-0-104"></a><span class="w">    </span><span class="n">MouseButtonLeft</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x10000004</span><span class="p">,</span><span class="w">   </span><span class="c1"># Mouse Left Button (MB1)</span>
+</span><span id="__span-0-105"><a id="__codelineno-0-105" name="__codelineno-0-105" href="#__codelineno-0-105"></a><span class="w">    </span><span class="n">MouseButtonRight</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x10000005</span><span class="w">   </span><span class="c1"># Mouse Right Button (MB2)</span>
+</span><span id="__span-0-106"><a id="__codelineno-0-106" name="__codelineno-0-106" href="#__codelineno-0-106"></a><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="hattype">HatType</h2>
 <div class="language-sq highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">enum</span><span class="w"> </span><span class="nc">HatType</span>
