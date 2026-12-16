@@ -2,9 +2,9 @@
     Do not rely on enum values staying the same!  
     Always use the fully qualified name. i.e. `Race.Human`, not `1`!
 
-## KeyboardKey
+## InputButton
 ```sq
-enum KeyboardKey
+enum InputButton
 {
     Invalid = 0x0,
     Tab = 0x09,
@@ -106,7 +106,9 @@ enum KeyboardKey
     NumPadEnter = 0x00010001,
     XMouseButton1 = 0x10000001,     # Mouse Side Button 1 (MB4)
     XMouseButton2 = 0x10000002,     # Mouse Side Button 2 (MB5)
-    MouseButtonMiddle = 0x10000003  # Mouse Middle Button (MB3)
+    MouseButtonMiddle = 0x10000003, # Mouse Middle Button (MB3)
+    MouseButtonLeft = 0x10000004,   # Mouse Left Button (MB1)
+    MouseButtonRight = 0x10000005   # Mouse Right Button (MB2)
 }
 ```
 

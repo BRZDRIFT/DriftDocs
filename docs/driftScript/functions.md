@@ -884,7 +884,7 @@ table params = {
     HatType m_hat,
     ShoeType m_shoes,
     int m_size,
-    KeyboardKey m_buildKey,
+    InputButton m_buildKey,
     Expr<int> m_gemstoneCost,
     Expr<int> m_fungusCost,
     Expr<int> m_buildTime,
