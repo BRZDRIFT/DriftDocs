@@ -13,6 +13,7 @@ enum InputButton
     Delete = 0x2E,
     Backspace = 0x08,
     Pause = 0x13,
+    CapsLock = 0x14,
     Insert = 0x2D,
     BracketOpen = 0xDB,     # [
     BracketClose = 0xDD,    # ]
