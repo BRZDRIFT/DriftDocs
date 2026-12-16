@@ -6,7 +6,52 @@
 ```sq
 enum KeyboardKey
 {
-    Invalid = 0,
+    Invalid = 0x0,
+    Tab = 0x09,
+    Escape = 0x1B,
+    Enter = 0x0D,
+    Delete = 0x2E,
+    Backspace = 0x08,
+    Pause = 0x13,
+    Insert = 0x2D,
+    BracketOpen = 0xDB,     # [
+    BracketClose = 0xDD,    # ]
+    BackSlash = 0xDC,       # \
+    SemiColon = 0xBA,       # ;
+    Apostrophe = 0xDE,      # '
+    Comma = 0xBC,           # ,
+    Period = 0xBE,          # .
+    ForwardSlash = 0xBF,    # /
+    LShift = 0xA0,
+    RShift = 0xA1,
+    LControl = 0xA2,
+    RControl = 0xA3,
+    LAlt = 0xA4,
+    RAlt = 0xA5,
+    Equals = 0xBB,          # =
+    Minus = 0xBD,           # -
+    F1 = 0x70,
+    F2 = 0x71,
+    F3 = 0x72,
+    F4 = 0x73,
+    F5 = 0x74,
+    F6 = 0x75,
+    F7 = 0x76,
+    F8 = 0x77,
+    F9 = 0x78,
+    F10 = 0x79,
+    F11 = 0x7A,
+    F12 = 0x7B,
+    Num0 = '0',
+    Num1 = '1',
+    Num2 = '2',
+    Num3 = '3',
+    Num4 = '4',
+    Num5 = '5',
+    Num6 = '6',
+    Num7 = '7',
+    Num8 = '8',
+    Num9 = '9',
     A = 'A',
     B = 'B',
     C = 'C',
@@ -33,8 +78,47 @@ enum KeyboardKey
     X = 'X',
     Y = 'Y',
     Z = 'Z',
+    NumPad0 = 0x60,
+    NumPad1 = 0x61,
+    NumPad2 = 0x62,
+    NumPad3 = 0x63,
+    NumPad4 = 0x64,
+    NumPad5 = 0x65,
+    NumPad6 = 0x66,
+    NumPad7 = 0x67,
+    NumPad8 = 0x68,
+    NumPad9 = 0x69,
+    Home = 0x24,
+    End = 0x23,
+    PageUp = 0x21,
+    PageDown = 0x22,
+    NumPadMultiply = 0x6A,
+    NumPadAdd = 0x6B,
+    NumPadSubtract = 0x6D,
+    NumPadDecimal = 0x6E,
+    NumPadDivide = 0x6F,
+    Tilde = 0xC0,           # `
     Space = 0x20,
-    Escape = 0x1B
+    Left = 0x25,                    # Arrow Key Left
+    Up = 0x26,                      # Arrow Key Up
+    Right = 0x27,                   # Arrow Key Right
+    Down = 0x28,                    # Arrow Key Down
+    NumPadEnter = 0x00010001,
+    XMouseButton1 = 0x10000001,     # Mouse Side Button 1 (MB4)
+    XMouseButton2 = 0x10000002,     # Mouse Side Button 2 (MB5)
+    MouseButtonMiddle = 0x10000003  # Mouse Middle Button (MB3)
+}
+```
+
+
+## MouseButton
+```sq
+enum MouseButton
+{
+    Invalid = 0,
+    Left = 1,
+    Right = 2,
+    Middle = 3
 }
 ```
 
