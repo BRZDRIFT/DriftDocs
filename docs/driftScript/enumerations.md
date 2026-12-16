@@ -92,11 +92,11 @@ enum KeyboardKey
     End = 0x23,
     PageUp = 0x21,
     PageDown = 0x22,
-    NumPadMultiply = 0x6A,
-    NumPadAdd = 0x6B,
-    NumPadSubtract = 0x6D,
-    NumPadDecimal = 0x6E,
-    NumPadDivide = 0x6F,
+    NumPadMultiply = 0x6A,  # *
+    NumPadAdd = 0x6B,       # +
+    NumPadSubtract = 0x6D,  # -
+    NumPadDecimal = 0x6E,   # .
+    NumPadDivide = 0x6F,    # /
     Tilde = 0xC0,           # `
     Space = 0x20,
     Left = 0x25,                    # Arrow Key Left
