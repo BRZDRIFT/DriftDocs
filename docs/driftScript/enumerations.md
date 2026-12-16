@@ -363,7 +363,7 @@ enum UnitProp
 {
     Invalid = 0,                    # Access/Type
     MaxHealth = 1,                  # Read (int)
-    Health = 2,                     # Read-Write (float)
+    Health = 2,                     # Read-Write-Add (float)
     MaxSpeed = 3,                   # Read (float)
     Size = 4,                       # Read (float)
     UdName = 5,                     # Read (string)
@@ -373,7 +373,7 @@ enum UnitProp
     ParentStarShip = 9,             # Read-Write (int)
     ParentBunker = 11,              # Read-Write (int)
     GunShipState = 12,              # Read-Write (GunShipState)
-    Level = 13,                     # Read-Write (int)
+    Level = 13,                     # Read-Write-Add (int)
     Tag = 14,                       # Read-Write (string)
     PlayerID = 15,                  # Read-Write (int)
     ForceGhostMode = 16,            # Read-Write (bool)
@@ -388,7 +388,11 @@ enum UnitProp
     LockUnitToJeep = 25,            # Read-Write (bool)
     QuadDamageTicksRemaining = 26,  # Read-Write (int)
     Hat = 27,                       # Read-Write-Nullable (HatType)
-    Shoes = 28                      # Read-Write-Nullable (ShoeType)
+    Shoes = 28,                     # Read-Write-Nullable (ShoeType)
+    ExtraArmor = 29,                # Read-Write-Add (float)
+    ExtraMaxSpeed = 30,             # Read-Write-Add (float)
+    ForceGlow = 31,                 # Read-Write (bool)
+    Armor = 32                      # Read (float)
 }
 ```
 
@@ -444,8 +448,8 @@ enum UdProp
 enum PlayerProp
 {
     Invalid = 0,                # Access/Type
-    Fungus = 1,                 # Read-Write (float)
-    Gemstone = 2,               # Read-Write (float)
+    Fungus = 1,                 # Read-Write-Add (float)
+    Gemstone = 2,               # Read-Write-Add (float)
     Supply = 3,                 # Read (int)
     MaxSupply = 4,              # Read (int)
     NumKills = 5,               # Read (int)
@@ -457,7 +461,7 @@ enum PlayerProp
     ChoseRandom = 11,           # Read (bool)
     Race = 12,                  # Read (int)
     StartLocationPosition = 16, # Read (Vec2)
-    Score = 17,                 # Read-Write (int)
+    Score = 17,                 # Read-Write-Add (int)
     IsNormalPlayer = 18,        # Read (bool)
     IsHumanPlayer = 19,         # Read (bool)
     IsComputerPlayer = 20,      # Read (bool)
@@ -497,7 +501,7 @@ enum ArmorType
 enum ForceProp
 {
     Invalid = 0,        # Access/Type
-    Score = 1,          # Read-Write (int)
+    Score = 1,          # Read-Write-Add (int)
     Name = 2,           # Read-Write (string)
     VictoryStatus = 3   # Read-Write (VictoryStatus)
 }
