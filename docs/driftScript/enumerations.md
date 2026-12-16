@@ -111,18 +111,6 @@ enum KeyboardKey
 ```
 
 
-## MouseButton
-```sq
-enum MouseButton
-{
-    Invalid = 0,
-    Left = 1,
-    Right = 2,
-    Middle = 3
-}
-```
-
-
 ## HatType
 ```sq
 enum HatType
