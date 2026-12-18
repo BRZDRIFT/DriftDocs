@@ -885,7 +885,7 @@ table params = {
     ShoeType m_shoes,
     bool m_bFootprints,
     int m_size,
-    InputButton m_buildKey,
+    InputCode m_buildKey,
     Expr<int> m_gemstoneCost,
     Expr<int> m_fungusCost,
     Expr<int> m_buildTime,

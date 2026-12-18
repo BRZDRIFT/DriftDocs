@@ -2,9 +2,9 @@
     Do not rely on enum values staying the same!  
     Always use the fully qualified name. i.e. `Race.Human`, not `1`!
 
-## InputButton
+## InputCode
 ```sq
-enum InputButton
+enum InputCode
 {
     Invalid = 0x0,
     Tab = 0x09,
@@ -14,6 +14,9 @@ enum InputButton
     Backspace = 0x08,
     Pause = 0x13,
     CapsLock = 0x14,
+    ScrollLock = 0x91,
+    NumLock = 0x90,
+    Print = 0x2C,
     Insert = 0x2D,
     BracketOpen = 0xDB,     # [
     BracketClose = 0xDD,    # ]
@@ -23,6 +26,9 @@ enum InputButton
     Comma = 0xBC,           # ,
     Period = 0xBE,          # .
     ForwardSlash = 0xBF,    # /
+    Menu = 0x5D,
+    LWin = 0x5B,
+    RWin = 0x5C,
     LShift = 0xA0,
     RShift = 0xA1,
     LControl = 0xA2,
