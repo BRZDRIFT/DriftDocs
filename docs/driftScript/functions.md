@@ -881,6 +881,8 @@ void gx_map_init_modify_ud_props(string unitName, table params)
 table params = {
     string m_friendlyName,
     string m_description,
+    string m_portrait,
+    bool m_bColoredPortrait,
     HatType m_hat,
     ShoeType m_shoes,
     bool m_bFootprints,

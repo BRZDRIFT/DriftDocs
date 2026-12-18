@@ -367,7 +367,8 @@ enum EventType
     ItemPickup = 14,            # Populates m_playerID, m_unitID, m_pos, m_itemUd, m_itemTag
     CustomSpellEvent = 15,      # Populates m_playerID, m_unitID, m_pos, m_customSpellEventTag
     UnitDeath = 16,             # Populates m_unitID, m_ud, m_unitTag, m_playerID, m_killerPlayerID, m_deathCause
-    TimerExpired = 17
+    TimerExpired = 17,
+    FallIntoSpace = 18          # Populates m_playerID, m_unitID
 }
 ```
 
