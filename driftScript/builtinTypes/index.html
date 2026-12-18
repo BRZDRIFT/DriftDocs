@@ -1749,7 +1749,7 @@
 </span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="kt">constructor</span><span class="p">(</span><span class="n">minPt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Vec2</span><span class="p">(),</span><span class="w"> </span><span class="n">maxPt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Vec2</span><span class="p">())</span>
 </span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>
 </span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="c1"># Creates an AABR given any two points</span>
-</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="c1"># Internally determines m_minPt and m_maxPt</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="c1"># Internally determines m_min and m_max</span>
 </span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="kt">function</span><span class="w"> </span><span class="n">CreateFromPoints</span><span class="p">(</span><span class="kt">Vec2</span><span class="w"> </span><span class="n">pt0</span><span class="p">,</span><span class="w"> </span><span class="kt">Vec2</span><span class="w"> </span><span class="n">pt1</span><span class="p">)</span>
 </span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>
 </span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">    </span><span class="c1"># Methods</span>
@@ -1771,8 +1771,8 @@
 </span><span id="__span-6-25"><a id="__codelineno-6-25" name="__codelineno-6-25" href="#__codelineno-6-25"></a><span class="w">    </span><span class="kt">function</span><span class="w"> </span><span class="n">ToFloat</span><span class="p">()</span><span class="w">              </span><span class="c1"># returns a copy as AABR&lt;float&gt;</span>
 </span><span id="__span-6-26"><a id="__codelineno-6-26" name="__codelineno-6-26" href="#__codelineno-6-26"></a>
 </span><span id="__span-6-27"><a id="__codelineno-6-27" name="__codelineno-6-27" href="#__codelineno-6-27"></a><span class="w">    </span><span class="c1"># Variables</span>
-</span><span id="__span-6-28"><a id="__codelineno-6-28" name="__codelineno-6-28" href="#__codelineno-6-28"></a><span class="w">    </span><span class="n">m_minPt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Vec2</span><span class="p">()</span>
-</span><span id="__span-6-29"><a id="__codelineno-6-29" name="__codelineno-6-29" href="#__codelineno-6-29"></a><span class="w">    </span><span class="n">m_maxPt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Vec2</span><span class="p">()</span><span class="w"> </span>
+</span><span id="__span-6-28"><a id="__codelineno-6-28" name="__codelineno-6-28" href="#__codelineno-6-28"></a><span class="w">    </span><span class="n">m_min</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Vec2</span><span class="p">()</span>
+</span><span id="__span-6-29"><a id="__codelineno-6-29" name="__codelineno-6-29" href="#__codelineno-6-29"></a><span class="w">    </span><span class="n">m_max</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Vec2</span><span class="p">()</span><span class="w"> </span>
 </span><span id="__span-6-30"><a id="__codelineno-6-30" name="__codelineno-6-30" href="#__codelineno-6-30"></a><span class="p">}</span>
 </span></code></pre></div></p>
 <p>Helper Create Functions:
@@ -1782,7 +1782,7 @@
 <ul>
 <li>By default <code>AABR</code> has scalar type of <code>float</code>.</li>
 <li>However you can change scalar type to be <code>int</code> by passing <code>Vec2&lt;int&gt;</code>'s into the constructor<ul>
-<li>(or by setting <code>m_minPt</code> and <code>m_maxPt</code> to <code>Vec2&lt;int&gt;</code> manually)</li>
+<li>(or by setting <code>m_min</code> and <code>m_max</code> to <code>Vec2&lt;int&gt;</code> manually)</li>
 </ul>
 </li>
 <li>Assignment operator <code>=</code> will only copy reference (not create a new <code>AABR</code>)</li>
