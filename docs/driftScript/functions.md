@@ -2451,7 +2451,6 @@ array.resize([size], [fill])
 array.reverse()
 array.sort([compare_func])
 array.slice(start[, end])
-array.weakref()
 array.tostring()
 array.clear()
 array.map(func(item_value, [item_index], [array_ref]))
@@ -2574,7 +2573,6 @@ string .tolower()
 string .toupper()
 string .normalchars()
 string[] .normalchars_array()
-weakref .weakref()
 ```
 
 ## print_debug
