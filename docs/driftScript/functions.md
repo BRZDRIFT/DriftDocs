@@ -883,6 +883,7 @@ table params = {
     string m_description,
     HatType m_hat,
     ShoeType m_shoes,
+    bool m_bFootprints,
     int m_size,
     InputButton m_buildKey,
     Expr<int> m_gemstoneCost,
@@ -2103,7 +2104,7 @@ mixed gx_get_unit_prop(UnitProp prop, int unitID)
 ```
 
 
-## 
+## gx_set_unit_prop
 ```sq
 gx_set_unit_prop (2 overloads)
 ```
@@ -2113,7 +2114,7 @@ void gx_set_unit_prop(UnitProp prop, int unitID, mixed val)
 void gx_set_unit_prop(UnitProp prop, int unitIDs[], mixed val)
 ```
 
-## 
+## gx_add_unit_prop
 ```sq
 gx_add_unit_prop (2 overloads)
 ```
@@ -2129,7 +2130,7 @@ mixed gx_get_ud_prop(UdProp prop, string udName)
 ```
 
 - Get unit data property
-## 
+## gx_set_ud_prop
 ```sq
 gx_set_ud_prop (2 overloads)
 ```
@@ -2146,7 +2147,7 @@ mixed gx_get_location_prop(LocationProp prop, string locationName)
 ```
 
 
-## 
+## gx_set_location_prop
 ```sq
 gx_set_location_prop (2 overloads)
 ```
@@ -2162,7 +2163,7 @@ mixed gx_get_player_prop(PlayerProp prop, int playerID)
 ```
 
 
-## 
+## gx_set_player_prop
 ```sq
 gx_set_player_prop (2 overloads)
 ```
@@ -2172,7 +2173,7 @@ void gx_set_player_prop(PlayerProp prop, int playerID, mixed val)
 void gx_set_player_prop(PlayerProp prop, int playerIDs[], mixed val)
 ```
 
-## 
+## gx_add_player_prop
 ```sq
 gx_add_player_prop (2 overloads)
 ```
@@ -2188,7 +2189,7 @@ mixed gx_get_decal_prop(DecalProp prop, int decalID)
 ```
 
 
-## 
+## gx_set_decal_prop
 ```sq
 gx_set_decal_prop (2 overloads)
 ```
@@ -2204,7 +2205,7 @@ mixed gx_get_force_prop(ForceProp prop, int forceID)
 ```
 
 
-## 
+## gx_set_force_prop
 ```sq
 gx_set_force_prop (2 overloads)
 ```
@@ -2214,7 +2215,7 @@ void gx_set_force_prop(ForceProp prop, int forceID, mixed val)
 void gx_set_force_prop(ForceProp prop, int forceIDs[], mixed val)
 ```
 
-## 
+## gx_add_force_prop
 ```sq
 gx_add_force_prop (2 overloads)
 ```

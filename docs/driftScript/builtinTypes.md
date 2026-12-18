@@ -136,7 +136,7 @@ class AABR {
     constructor(minPt = Vec2(), maxPt = Vec2())
 
     # Creates an AABR given any two points
-    # Internally determines m_minPt and m_maxPt
+    # Internally determines m_min and m_max
     static function CreateFromPoints(Vec2 pt0, Vec2 pt1)
     
     # Methods
@@ -158,8 +158,8 @@ class AABR {
     function ToFloat()              # returns a copy as AABR<float>
 
     # Variables
-    m_minPt = Vec2()
-    m_maxPt = Vec2() 
+    m_min = Vec2()
+    m_max = Vec2() 
 }
 ```
 
@@ -171,7 +171,7 @@ AABR AABR_int(minPt, maxPt)
 
 - By default `AABR` has scalar type of `float`.
 - However you can change scalar type to be `int` by passing `Vec2<int>`'s into the constructor
-    - (or by setting `m_minPt` and `m_maxPt` to `Vec2<int>` manually)
+    - (or by setting `m_min` and `m_max` to `Vec2<int>` manually)
 - Assignment operator `=` will only copy reference (not create a new `AABR`)
 - Use `clone` to make deep copy
 

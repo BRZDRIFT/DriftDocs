@@ -90,7 +90,15 @@ def ParseFuncton(lines, i):
     return prototype, comment
 
 def GetFunctionNameFromPrototype(prototype):
-    return prototype.split(' ')[1].split('(')[0]
+    words = prototype.split(' ')
+    for i in range(len(words)):
+        w = words[i]
+        if (i != 0):
+            if (w[0] == '('):
+                return words[i-1]
+        if '(' in w:
+            return w.split('(')[0]
+    return prototype
 
 def AnalyzeFunction(lines, i):
     prototype, comment = ParseFuncton(lines, i)
