@@ -1227,18 +1227,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gx_bank_set" class="md-nav__link">
+  <a href="#gx_bank_get_or_default" class="md-nav__link">
     <span class="md-ellipsis">
-      gx_bank_set
+      gx_bank_get_or_default
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#gx_bank_get_or_default" class="md-nav__link">
+  <a href="#gx_bank_set" class="md-nav__link">
     <span class="md-ellipsis">
-      gx_bank_get_or_default
+      gx_bank_set
     </span>
   </a>
   
@@ -3804,18 +3804,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gx_bank_set" class="md-nav__link">
+  <a href="#gx_bank_get_or_default" class="md-nav__link">
     <span class="md-ellipsis">
-      gx_bank_set
+      gx_bank_get_or_default
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#gx_bank_get_or_default" class="md-nav__link">
+  <a href="#gx_bank_set" class="md-nav__link">
     <span class="md-ellipsis">
-      gx_bank_get_or_default
+      gx_bank_set
     </span>
   </a>
   
@@ -6148,18 +6148,18 @@
 <li>Partially implemented (please do not use)</li>
 <li>Must be called in gx_sim_* stage</li>
 </ul>
-<h2 id="gx_bank_set">gx_bank_set</h2>
-<div class="language-sq highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">gx_bank_set</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="w"> </span><span class="n">overloads</span><span class="p">)</span>
-</span></code></pre></div>
-<div class="language-sq highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kt">void</span><span class="w"> </span><span class="n">gx_bank_set</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">bankName</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">playerID</span><span class="p">,</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">bankKey</span><span class="p">,</span><span class="w"> </span><span class="kt">mixed</span><span class="w"> </span><span class="n">bankKey</span><span class="p">)</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kt">void</span><span class="w"> </span><span class="n">gx_bank_set</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">bankName</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">playerIDs</span><span class="p">[],</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">bankKey</span><span class="p">,</span><span class="w"> </span><span class="kt">mixed</span><span class="w"> </span><span class="n">bankKey</span><span class="p">)</span>
+<h2 id="gx_bank_get_or_default">gx_bank_get_or_default</h2>
+<div class="language-sq highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kt">mixed</span><span class="w"> </span><span class="n">gx_bank_get_or_default</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">bankName</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">playerID</span><span class="p">,</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">bankKey</span><span class="p">,</span><span class="w"> </span><span class="kt">mixed</span><span class="w"> </span><span class="n">defaultValue</span><span class="p">)</span>
 </span></code></pre></div>
 <ul>
 <li>Partially implemented (please do not use)</li>
 <li>Must be called in gx_sim_* stage</li>
 </ul>
-<h2 id="gx_bank_get_or_default">gx_bank_get_or_default</h2>
-<div class="language-sq highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kt">mixed</span><span class="w"> </span><span class="n">gx_bank_get_or_default</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">bankName</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">playerID</span><span class="p">,</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">bankKey</span><span class="p">,</span><span class="w"> </span><span class="kt">mixed</span><span class="w"> </span><span class="n">defaultValue</span><span class="p">)</span>
+<h2 id="gx_bank_set">gx_bank_set</h2>
+<div class="language-sq highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">gx_bank_set</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="w"> </span><span class="n">overloads</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-sq highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kt">void</span><span class="w"> </span><span class="n">gx_bank_set</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">bankName</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">playerID</span><span class="p">,</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">bankKey</span><span class="p">,</span><span class="w"> </span><span class="kt">mixed</span><span class="w"> </span><span class="n">bankKey</span><span class="p">)</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kt">void</span><span class="w"> </span><span class="n">gx_bank_set</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">bankName</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">playerIDs</span><span class="p">[],</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">bankKey</span><span class="p">,</span><span class="w"> </span><span class="kt">mixed</span><span class="w"> </span><span class="n">bankKey</span><span class="p">)</span>
 </span></code></pre></div>
 <ul>
 <li>Partially implemented (please do not use)</li>
