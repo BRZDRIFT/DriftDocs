@@ -2051,6 +2051,13 @@ void gx_bank_init(string bankName)
 
 - Partially implemented (please do not use yet)
 - Must be called in `gx_map_init` stage
+## gx_bank_get_keys
+```sq
+string[] gx_bank_get_keys(string bankName, int playerID)
+```
+
+- Partially implemented (please do not use yet)
+- Must be called in `gx_sim_*` stage
 ## gx_bank_get
 ```sq
 mixed gx_bank_get(string bankName, int playerID, string key)
