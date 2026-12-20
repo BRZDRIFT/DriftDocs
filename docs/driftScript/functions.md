@@ -2050,21 +2050,21 @@ void gx_bank_init(string bankName)
 ```
 
 - Partially implemented (please do not use yet)
-- Must be called in gx_map_init stage
+- Must be called in `gx_map_init` stage
 ## gx_bank_get
 ```sq
 mixed gx_bank_get(string bankName, int playerID, string key)
 ```
 
 - Partially implemented (please do not use yet)
-- Must be called in gx_sim_* stage
+- Must be called in `gx_sim_*` stage
 ## gx_bank_get_or_default
 ```sq
 mixed gx_bank_get_or_default(string bankName, int playerID, string key, mixed defaultValue)
 ```
 
 - Partially implemented (please do not use yet)
-- Must be called in gx_sim_* stage
+- Must be called in `gx_sim_*` stage
 ## gx_bank_set
 ```sq
 gx_bank_set (2 overloads)
@@ -2078,7 +2078,7 @@ void gx_bank_set(string bankName, int playerIDs[], string key, mixed val)
 - Partially implemented (please do not use yet)
 - `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 - passing `null` to `val` will delete the `key`
-- Must be called in gx_sim_* stage
+- Must be called in `gx_sim_*` stage
 ## gx_bank_delete
 ```sq
 gx_bank_delete (2 overloads)
@@ -2090,7 +2090,7 @@ void gx_bank_delete(string bankName, int playerIDs[], string key)
 ```
 
 - Partially implemented (please do not use yet)
-- Must be called in gx_sim_* stage
+- Must be called in `gx_sim_*` stage
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
