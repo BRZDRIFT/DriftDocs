@@ -2046,7 +2046,7 @@ string gx_to_debug_string(object obj, bool bVerbose = false)
 - output may differ depending on game version
 ## gx_bank_init
 ```sq
-void gx_bank_init(bankName)
+void gx_bank_init(string bankName)
 ```
 
 - Partially implemented (does not save after game atm)
