@@ -12,6 +12,13 @@ mixed gx_bank_get(string bankName, int playerID, mixed bankKey)
 
 - Partially implemented (please do not use)
 - Must be called in gx_sim_* stage
+## gx_bank_get_or_default
+```sq
+mixed gx_bank_get_or_default(string bankName, int playerID, string bankKey, mixed defaultValue)
+```
+
+- Partially implemented (please do not use)
+- Must be called in gx_sim_* stage
 ## gx_bank_set
 ```sq
 gx_bank_set (2 overloads)
@@ -20,13 +27,6 @@ gx_bank_set (2 overloads)
 ```sq
 void gx_bank_set(string bankName, int playerID, string bankKey, mixed bankKey)
 void gx_bank_set(string bankName, int playerIDs[], string bankKey, mixed bankKey)
-```
-
-- Partially implemented (please do not use)
-- Must be called in gx_sim_* stage
-## gx_bank_get_or_default
-```sq
-mixed gx_bank_get_or_default(string bankName, int playerID, string bankKey, mixed defaultValue)
 ```
 
 - Partially implemented (please do not use)
