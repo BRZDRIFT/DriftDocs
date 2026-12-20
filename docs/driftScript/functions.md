@@ -2074,6 +2074,15 @@ mixed gx_bank_get_or_default(string bankName, int playerID, string key, mixed de
 - Partially implemented (please do not use yet)
 - `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 - Must be called in `gx_sim_*` stage
+## gx_bank_has_key
+```sq
+bool gx_bank_has_key(string bankName, int playerID, string key)
+```
+
+- Partially implemented (please do not use yet)
+- returns `true` if `bankKey` exists
+- equivalent to calling `gx_bank_get(..)` and checking if not equal to `null`
+- Must be called in `gx_sim_*` stage
 ## gx_bank_set
 ```sq
 gx_bank_set (2 overloads)
