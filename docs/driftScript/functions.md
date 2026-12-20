@@ -2053,7 +2053,7 @@ void gx_bank_init(string bankName)
 - Must be called in gx_map_init stage
 ## gx_bank_get
 ```sq
-mixed gx_bank_get(string bankName, int playerID, mixed key)
+mixed gx_bank_get(string bankName, int playerID, string key)
 ```
 
 - Partially implemented (please do not use yet)
@@ -2076,6 +2076,7 @@ void gx_bank_set(string bankName, int playerIDs[], string key, mixed val)
 ```
 
 - Partially implemented (please do not use yet)
+- `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 - Must be called in gx_sim_* stage
 ## gx_bank_delete
 ```sq
