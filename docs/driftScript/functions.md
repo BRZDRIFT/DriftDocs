@@ -2077,6 +2077,7 @@ void gx_bank_set(string bankName, int playerIDs[], string key, mixed val)
 
 - Partially implemented (please do not use yet)
 - `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
+- passing `null` to `val` will delete the `key`
 - Must be called in gx_sim_* stage
 ## gx_bank_delete
 ```sq
