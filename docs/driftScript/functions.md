@@ -2053,14 +2053,14 @@ void gx_bank_init(string bankName)
 - Must be called in gx_map_init stage
 ## gx_bank_get
 ```sq
-mixed gx_bank_get(string bankName, int playerID, mixed bankKey)
+mixed gx_bank_get(string bankName, int playerID, mixed key)
 ```
 
 - Partially implemented (please do not use)
 - Must be called in gx_sim_* stage
 ## gx_bank_get_or_default
 ```sq
-mixed gx_bank_get_or_default(string bankName, int playerID, string bankKey, mixed defaultValue)
+mixed gx_bank_get_or_default(string bankName, int playerID, string key, mixed defaultValue)
 ```
 
 - Partially implemented (please do not use)
@@ -2071,8 +2071,8 @@ gx_bank_set (2 overloads)
 ```
 
 ```sq
-void gx_bank_set(string bankName, int playerID, string bankKey, mixed bankKey)
-void gx_bank_set(string bankName, int playerIDs[], string bankKey, mixed bankKey)
+void gx_bank_set(string bankName, int playerID, string key, mixed val)
+void gx_bank_set(string bankName, int playerIDs[], string key, mixed val)
 ```
 
 - Partially implemented (please do not use)
@@ -2083,8 +2083,8 @@ gx_bank_delete (2 overloads)
 ```
 
 ```sq
-void gx_bank_delete(string bankName, int playerID, string bankKey)
-void gx_bank_delete(string bankName, int playerIDs[], string bankKey)
+void gx_bank_delete(string bankName, int playerID, string key)
+void gx_bank_delete(string bankName, int playerIDs[], string key)
 ```
 
 - Partially implemented (please do not use)
