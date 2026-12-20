@@ -2081,7 +2081,7 @@ bool gx_bank_has_key(string bankName, int playerID, string key)
 
 - Partially implemented (please do not use yet)
 - returns `true` if `key` exists
-- equivalent to calling `gx_bank_get(..)` and checking if not equal to `null`
+- equivalent to calling `gx_bank_get(bankName, playerID, key) != null`
 - Must be called in `gx_sim_*` stage
 ## gx_bank_set
 ```sq
