@@ -2064,7 +2064,7 @@ mixed gx_bank_get(string bankName, int playerID, string key)
 ```
 
 - Partially implemented (please do not use yet)
-- returns `null` if `bankKey` does not exist
+- returns `null` if `key` does not exist
 - Must be called in `gx_sim_*` stage
 ## gx_bank_get_or_default
 ```sq
@@ -2080,7 +2080,7 @@ bool gx_bank_has_key(string bankName, int playerID, string key)
 ```
 
 - Partially implemented (please do not use yet)
-- returns `true` if `bankKey` exists
+- returns `true` if `key` exists
 - equivalent to calling `gx_bank_get(..)` and checking if not equal to `null`
 - Must be called in `gx_sim_*` stage
 ## gx_bank_set
