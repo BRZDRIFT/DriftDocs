@@ -1,48 +1,3 @@
-## gx_bank_init
-```sq
-void gx_bank_init(bankName)
-```
-
-- Partially implemented (does not save after game atm)
-- Must be called in gx_map_init stage
-## gx_bank_get
-```sq
-mixed gx_bank_get(string bankName, int playerID, mixed bankKey)
-```
-
-- Partially implemented (please do not use)
-- Must be called in gx_sim_* stage
-## gx_bank_get_or_default
-```sq
-mixed gx_bank_get_or_default(string bankName, int playerID, string bankKey, mixed defaultValue)
-```
-
-- Partially implemented (please do not use)
-- Must be called in gx_sim_* stage
-## gx_bank_set
-```sq
-gx_bank_set (2 overloads)
-```
-
-```sq
-void gx_bank_set(string bankName, int playerID, string bankKey, mixed bankKey)
-void gx_bank_set(string bankName, int playerIDs[], string bankKey, mixed bankKey)
-```
-
-- Partially implemented (please do not use)
-- Must be called in gx_sim_* stage
-## gx_bank_delete
-```sq
-gx_bank_delete (2 overloads)
-```
-
-```sq
-void gx_bank_delete(string bankName, int playerID, string bankKey)
-void gx_bank_delete(string bankName, int playerIDs[], string bankKey)
-```
-
-- Partially implemented (please do not use)
-- Must be called in gx_sim_* stage
 ## gx_get_bg_shader_val
 ```sq
 float gx_get_bg_shader_val(int index)
@@ -2089,6 +2044,51 @@ string gx_to_debug_string(object obj, bool bVerbose = false)
 - returns string for table/array/object
 - do not rely on output staying the same
 - output may differ depending on game version
+## gx_bank_init
+```sq
+void gx_bank_init(bankName)
+```
+
+- Partially implemented (does not save after game atm)
+- Must be called in gx_map_init stage
+## gx_bank_get
+```sq
+mixed gx_bank_get(string bankName, int playerID, mixed bankKey)
+```
+
+- Partially implemented (please do not use)
+- Must be called in gx_sim_* stage
+## gx_bank_get_or_default
+```sq
+mixed gx_bank_get_or_default(string bankName, int playerID, string bankKey, mixed defaultValue)
+```
+
+- Partially implemented (please do not use)
+- Must be called in gx_sim_* stage
+## gx_bank_set
+```sq
+gx_bank_set (2 overloads)
+```
+
+```sq
+void gx_bank_set(string bankName, int playerID, string bankKey, mixed bankKey)
+void gx_bank_set(string bankName, int playerIDs[], string bankKey, mixed bankKey)
+```
+
+- Partially implemented (please do not use)
+- Must be called in gx_sim_* stage
+## gx_bank_delete
+```sq
+gx_bank_delete (2 overloads)
+```
+
+```sq
+void gx_bank_delete(string bankName, int playerID, string bankKey)
+void gx_bank_delete(string bankName, int playerIDs[], string bankKey)
+```
+
+- Partially implemented (please do not use)
+- Must be called in gx_sim_* stage
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
