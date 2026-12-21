@@ -2108,6 +2108,25 @@ void gx_bank_delete(string bankName, int playerIDs[], string key)
 
 - Partially implemented (please do not use yet)
 - Must be called in `gx_sim_*` stage
+## gx_bank_clear
+```sq
+gx_bank_clear (2 overloads)
+```
+
+```sq
+void gx_bank_clear(string bankName, int playerID)
+void gx_bank_clear(string bankName, int playerIDs[])
+```
+
+- Partially implemented (please do not use yet)
+- Must be called in `gx_sim_*` stage
+## gx_bank_empty
+```sq
+bool gx_bank_empty(string bankName, int playerID)
+```
+
+- Partially implemented (please do not use yet)
+- Must be called in `gx_sim_*` stage
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
