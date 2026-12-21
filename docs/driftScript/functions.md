@@ -2046,43 +2046,45 @@ string gx_to_debug_string(object obj, bool bVerbose = false)
 - output may differ depending on game version
 ## gx_bank_init
 ```sq
-void gx_bank_init(string bankName)
+gx_bank_init (2 overloads)
 ```
 
-- Partially implemented (please do not use yet)
+```sq
+void gx_bank_init(string bankName)
+void gx_bank_init(string bankNames[])
+```
+
 - Must be called in `gx_map_init` stage
+- You must call this for every bank file you plan to use, otherwise all other bank functions will be no-ops.
 ## gx_bank_get_keys
 ```sq
 string[] gx_bank_get_keys(string bankName, int playerID)
 ```
 
-- Partially implemented (please do not use yet)
 - Must be called in `gx_sim_*` stage
+- Returns all keys in the bank file
 ## gx_bank_get
 ```sq
 mixed gx_bank_get(string bankName, int playerID, string key)
 ```
 
-- Partially implemented (please do not use yet)
-- returns `null` if `key` does not exist
 - Must be called in `gx_sim_*` stage
+- returns `null` if `key` does not exist
 ## gx_bank_get_or_default
 ```sq
 mixed gx_bank_get_or_default(string bankName, int playerID, string key, mixed defaultValue)
 ```
 
-- Partially implemented (please do not use yet)
-- `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 - Must be called in `gx_sim_*` stage
+- `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 ## gx_bank_has_key
 ```sq
 bool gx_bank_has_key(string bankName, int playerID, string key)
 ```
 
-- Partially implemented (please do not use yet)
+- Must be called in `gx_sim_*` stage
 - returns `true` if `key` exists
 - equivalent to calling `gx_bank_get(bankName, playerID, key) != null`
-- Must be called in `gx_sim_*` stage
 ## gx_bank_set
 ```sq
 gx_bank_set (2 overloads)
@@ -2093,9 +2095,9 @@ void gx_bank_set(string bankName, int playerID, string key, mixed val)
 void gx_bank_set(string bankName, int playerIDs[], string key, mixed val)
 ```
 
-- Partially implemented (please do not use yet)
 - `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 - Must be called in `gx_sim_*` stage
+- Adds/Modifies data in the bank file
 ## gx_bank_delete
 ```sq
 gx_bank_delete (2 overloads)
@@ -2106,8 +2108,8 @@ void gx_bank_delete(string bankName, int playerID, string key)
 void gx_bank_delete(string bankName, int playerIDs[], string key)
 ```
 
-- Partially implemented (please do not use yet)
 - Must be called in `gx_sim_*` stage
+- Deletes the key in the bank file
 ## gx_bank_clear
 ```sq
 gx_bank_clear (2 overloads)
@@ -2118,15 +2120,15 @@ void gx_bank_clear(string bankName, int playerID)
 void gx_bank_clear(string bankName, int playerIDs[])
 ```
 
-- Partially implemented (please do not use yet)
 - Must be called in `gx_sim_*` stage
+- Removes all data in bank file
 ## gx_bank_empty
 ```sq
 bool gx_bank_empty(string bankName, int playerID)
 ```
 
-- Partially implemented (please do not use yet)
 - Must be called in `gx_sim_*` stage
+- Returns `true` if bank file is empty
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
