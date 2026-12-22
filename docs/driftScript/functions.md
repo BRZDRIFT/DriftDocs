@@ -2046,16 +2046,13 @@ string gx_to_debug_string(object obj, bool bVerbose = false)
 - output may differ depending on game version
 ## gx_bank_init
 ```sq
-gx_bank_init (2 overloads)
-```
-
-```sq
 void gx_bank_init(string bankName)
-void gx_bank_init(string bankNames[])
 ```
 
 - Must be called in `gx_map_init` stage
-- You must call this for every bank file you plan to use, otherwise all other bank functions will be no-ops.
+- You must call this for every bank file you plan to use, otherwise bank operations will be no-ops.
+- Maximum 32 characters, cannot be empty string.
+- Valid Characters: `[A-Z]`, `[a-z]`, `-`, and `_`.
 ## gx_bank_get_keys
 ```sq
 string[] gx_bank_get_keys(string bankName, int playerID)
