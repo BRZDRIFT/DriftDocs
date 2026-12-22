@@ -2066,6 +2066,7 @@ mixed gx_bank_get(string bankName, int playerID, string key)
 ```
 
 - Must be called in `gx_sim_*` stage
+- returns a copy of the data in the bank file for `key`
 - returns `null` if `key` does not exist
 ## gx_bank_get_or_default
 ```sq
@@ -2095,7 +2096,7 @@ void gx_bank_set(string bankName, int playerIDs[], string key, mixed val)
 
 - `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
 - Must be called in `gx_sim_*` stage
-- Adds/Modifies data in the bank file
+- Makes a deep copy of `val` and stores it into the bank file
 ## gx_bank_delete
 ```sq
 gx_bank_delete (2 overloads)
