@@ -2074,6 +2074,7 @@ mixed gx_bank_get_or_default(string bankName, int playerID, string key, mixed de
 
 - Must be called in `gx_sim_*` stage
 - `mixed` can be `int`, `float`, `bool`, `string`, `array`, or `table`
+- Tries to get value associated with `key`, if it does not exist, `defaultValue` will be returned.
 ## gx_bank_has_key
 ```sq
 bool gx_bank_has_key(string bankName, int playerID, string key)
