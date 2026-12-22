@@ -2052,7 +2052,7 @@ void gx_bank_init(string bankName)
 - Must be called in `gx_map_init` stage
 - You must call this for every bank file you plan to use, otherwise corespondnig bank operations will be no-ops.
 - Maximum 32 characters, cannot be empty string.
-- Valid Characters: `[A-Z]`, `[a-z]`, `-`, and `_`.
+- Valid Characters: `[A-Z]`, `[a-z]`, `-`, and `_`
 ## gx_bank_get_keys
 ```sq
 string[] gx_bank_get_keys(string bankName, int playerID)
