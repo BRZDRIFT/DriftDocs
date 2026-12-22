@@ -7911,6 +7911,7 @@
 </span></code></pre></div>
 <ul>
 <li>Must be called in <code>gx_sim_*</code> stage</li>
+<li>returns a copy of the data in the bank file for <code>key</code></li>
 <li>returns <code>null</code> if <code>key</code> does not exist</li>
 </ul>
 <h2 id="gx_bank_get_or_default">gx_bank_get_or_default</h2>
@@ -7938,7 +7939,7 @@
 <ul>
 <li><code>mixed</code> can be <code>int</code>, <code>float</code>, <code>bool</code>, <code>string</code>, <code>array</code>, or <code>table</code></li>
 <li>Must be called in <code>gx_sim_*</code> stage</li>
-<li>Adds/Modifies data in the bank file</li>
+<li>Makes a deep copy of <code>val</code> and stores it into the bank file</li>
 </ul>
 <h2 id="gx_bank_delete">gx_bank_delete</h2>
 <div class="language-sq highlight"><pre><span></span><code><span id="__span-255-1"><a id="__codelineno-255-1" name="__codelineno-255-1" href="#__codelineno-255-1"></a><span class="n">gx_bank_delete</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="w"> </span><span class="n">overloads</span><span class="p">)</span>
