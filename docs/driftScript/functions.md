@@ -893,6 +893,7 @@ table params = {
     ShoeType m_shoes,
     bool m_bFootprints,
     int m_size,
+    int m_timeToLive,   # set to -1 to live forever (time in ticks)
     InputCode m_buildKey,
     Expr<int> m_gemstoneCost,
     Expr<int> m_fungusCost,
