@@ -892,6 +892,7 @@ table params = {
     HatType m_hat,
     ShoeType m_shoes,
     bool m_bFootprints,
+    bool m_bChangePlayerOnTouch,
     int m_size,
     int m_timeToLive,   # set to -1 to live forever (time in ticks)
     InputCode m_buildKey,
