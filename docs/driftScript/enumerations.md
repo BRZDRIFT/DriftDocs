@@ -478,7 +478,8 @@ enum UnitProp
     ResolvedShoes = 33,             # Read (ShoeType)
     ResolvedHat = 34,               # Read (HatType)
     ResolvedFriendlyName = 35,      # Read (string)
-    ForceDriftMode = 36             # Read-Write (bool)
+    ForceDriftMode = 36,            # Read-Write (bool)
+    FlagColor = 37,                 # Read-Write (Vec3 srgb [0.0 - 1.0])
 }
 ```
 
@@ -565,7 +566,8 @@ enum PlayerProp
     CurrentAPM = 32,            # Read (int)
     AverageAPM = 33,            # Read (int)
     PingMs = 34,                # Read (int)
-    SimUpdateTimeMs = 35        # Read (int)
+    SimUpdateTimeMs = 35,       # Read (int)
+    ProfileImage = 38           # Read (string)
 }
 ```
 
