@@ -182,11 +182,13 @@ table params = {
     BoundsCheck m_boundsCheck               # Default: BoundsCheck.Center
     int m_playerIDs[],                      # Optional, Filter for player_id
     int m_forceIDs[],                       # Optional, Filter for force_id
-    string m_uds[],                   # Optional, Filter for certain unit types
-    string m_exceptUds[],             # Optional, ignore certain unit types
+    string m_uds[],                         # Optional, Filter for certain unit types
+    string m_exceptUds[],                   # Optional, ignore certain unit types
+    string m_vars[],                        # Optional, Filter for UnitVariables (gx_set_unit_var)
+    string m_exceptVars[],                  # Optional, ignore if unit var is set
     bool m_bIncludeAirUnits = true,         # Optional, Set to false if you want to exclude air units
     bool m_bIncludeGroundUnits = true,      # Optional, set to false if you want to exclude ground units
-    bool m_bIncludeCompletedUnits = true,    # Optional, include units fully constructed
+    bool m_bIncludeCompletedUnits = true,   # Optional, include units fully constructed
     bool m_bIncludeNotCompletedUnits = false # Optional, include units not yet fully constructed
     bool m_bIncludeKilledUnits = false,     # Optional, Set to true if you want to include killed units
     bool m_bIncludeRemovedUnits = false,    # Optional, set to true if you want to include removed units
@@ -1156,12 +1158,6 @@ void gx_set_unit_var(int unit_id, string varName, mixed varValue)
 ## gx_add_unit_var
 ```sq
 void gx_add_unit_var(int unit_id, string varName, mixed varValue)
-```
-
-
-## gx_get_units_with_var
-```sq
-int[] gx_get_units_with_var(string varName)
 ```
 
 
