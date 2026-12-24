@@ -567,7 +567,7 @@ enum PlayerProp
     AverageAPM = 33,            # Read (int)
     PingMs = 34,                # Read (int)
     SimUpdateTimeMs = 35,       # Read (int)
-    ProfileImage = 38           # Read (string)
+    ProfileImage = 36           # Read (string)
 }
 ```
 

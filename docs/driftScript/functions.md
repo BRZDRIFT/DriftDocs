@@ -2046,6 +2046,41 @@ string gx_to_debug_string(object obj, bool bVerbose = false)
 - returns string for table/array/object
 - do not rely on output staying the same
 - output may differ depending on game version
+## gx_unit_image_set
+```sq
+void gx_unit_image_set(int unitID, int|string keyOrIndex, string|null value)
+```
+
+- allows you to override the image a unit is displaying for a slot
+- if `keyOrIndex` is `integer`, it is interpreted as an array index, otherwise a key
+- if `value` is an empty string, image will not be displayed for that slot
+- if `value` is `null`, the image will fall back to default image within the `ud`
+## gx_unit_image_get
+```sq
+string|null gx_unit_image_get(int unitID, int|string keyOrIndex)
+```
+
+- returns the overridden image at `keyOrIndex`
+## gx_unit_image_get_resolved
+```sq
+string gx_unit_image_get_resolved(int unitID, int|string keyOrIndex)
+```
+
+- returns the actual image the unit is showing at the slot `keyOrIndex`
+## gx_unit_image_get_ud_keys
+```sq
+string[] gx_unit_image_get_ud_keys(string ud)
+```
+
+- returns the image slot keys for the `ud` (unit data)
+- Expects `ud`! Not `unitID`..
+## gx_unit_image_get_ud_keys_count
+```sq
+int gx_unit_image_get_ud_keys_count(string ud)
+```
+
+- returns number of image slots for the `ud`
+- Expects `ud`! Not `unitID`..
 ## gx_bank_init
 ```sq
 void gx_bank_init(string bankName)
