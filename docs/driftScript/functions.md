@@ -1159,6 +1159,24 @@ void gx_add_unit_var(int unit_id, string varName, mixed varValue)
 ```
 
 
+## gx_get_units_with_var
+```sq
+int[] gx_get_units_with_var(string varName)
+```
+
+
+## gx_delete_unit_var
+```sq
+void gx_delete_unit_var(int unitID, string varName)
+```
+
+
+## gx_has_unit_var
+```sq
+bool gx_has_unit_var(int unitID, string varName)
+```
+
+
 ## gx_set_unit_ammo
 ```sq
 void gx_set_unit_ammo(int unit_id, string ammoName, int count)
