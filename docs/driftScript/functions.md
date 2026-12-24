@@ -2048,35 +2048,27 @@ string gx_to_debug_string(object obj, bool bVerbose = false)
 - output may differ depending on game version
 ## gx_unit_image_set
 ```sq
-void gx_unit_image_set(int unitID, int|string keyOrIndex, string|null value)
+void gx_unit_image_set(int unitID, int index, string|null value)
 ```
 
-- allows you to override the image a unit is displaying for a slot
-- if `keyOrIndex` is `integer`, it is interpreted as an array index, otherwise a key
+- allows you to override the image a unit is displaying for the slot at `index`
 - if `value` is an empty string, image will not be displayed for that slot
 - if `value` is `null`, the image will fall back to default image within the `ud`
 ## gx_unit_image_get
 ```sq
-string|null gx_unit_image_get(int unitID, int|string keyOrIndex)
+string|null gx_unit_image_get(int unitID, int index)
 ```
 
-- returns the overridden image at `keyOrIndex`
+- returns the overridden image at `index`
 ## gx_unit_image_get_resolved
 ```sq
-string gx_unit_image_get_resolved(int unitID, int|string keyOrIndex)
+string gx_unit_image_get_resolved(int unitID, int index)
 ```
 
-- returns the actual image the unit is showing at the slot `keyOrIndex`
-## gx_unit_image_get_ud_keys
+- returns the actual image the unit is showing at the slot at `index`
+## gx_unit_image_get_ud_count
 ```sq
-string[] gx_unit_image_get_ud_keys(string ud)
-```
-
-- returns the image slot keys for the `ud` (unit data)
-- Expects `ud`! Not `unitID`..
-## gx_unit_image_get_ud_keys_count
-```sq
-int gx_unit_image_get_ud_keys_count(string ud)
+int gx_unit_image_get_ud_count(string ud)
 ```
 
 - returns number of image slots for the `ud`
