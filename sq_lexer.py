@@ -88,7 +88,8 @@ class SquirrelLexer(MyCppLexer):
             'BuildItemTable', 'BuildItemType', 'UdProp', 'null', 'AuraTable',
             'clone', 'TextHorzAlign', 'TextVertAlign', 'TextHorzExpandDirection',
             'TextVertExpandDirection', 'ObjectiveStatus', 'ExplosionType', 'HatType',
-            'ShoeType', 'IntN', 'FloatN', 'VecN', 'InputCode', 'weakref'
+            'ShoeType', 'IntN', 'FloatN', 'VecN', 'InputCode', 'weakref',
+            'FogOfWarBlockerType'
     )
 
     def get_tokens_unprocessed(self, text, stack=('root',)):
