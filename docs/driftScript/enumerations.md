@@ -653,8 +653,8 @@ enum ExplosionType
 enum FogOfWarBlockerType
 {
     None = 0,   # Unit does not block vision
-    Strong = 1, # Blocks units from even looking at the unit.. Usually you should NOT use this!!
-    Normal = 2  # Normal vision blocker
+    Strong = 1, # Blocks vision even looking at the current unit.. Usually you should NOT use this!!
+    Normal = 2  # Blocks vision behind current unit
 }
 ```
 
