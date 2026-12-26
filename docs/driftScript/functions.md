@@ -903,7 +903,7 @@ table params = {
     Expr<int> m_buildTime,
     int m_supplyCost,
     bool m_bDriftMode,
-    bool m_bVisionBlocker,
+    FogOfWarBlockerType m_fowBlockerType,
     Expr<bool> m_req,
     bool m_bHasHealth,
     int m_maxHealth,
