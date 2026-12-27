@@ -1532,8 +1532,9 @@
 </span></code></pre></div>
 <div class="language-sq highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kt">table</span><span class="w"> </span><span class="n">extra</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">m_bSetByScript</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">m_oldLevel</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="p">}</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">m_oldLevel</span><span class="p">,</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">m_bPlayerResearch</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">}</span>
 </span></code></pre></div>
 <ul>
 <li>Called when a player or unit research is complete</li>
@@ -1542,6 +1543,7 @@
 <li>Note: <code>extra</code> parameter is optional</li>
 <li>Must set <code>m_onFinishedCallbackName</code> via <code>gx_map_init_modify_player_research_props</code> or <code>gx_map_init_modify_unit_research_props</code> to enable this callback</li>
 <li>Can also set <code>m_onFinishedCallbackName</code> via Data Editor for the specific research</li>
+<li><code>extra.m_bSetByScript</code> will be <code>true</code> if research was completed via <code>gx_set_player_research_level</code> or <code>gx_set_unit_research_level</code></li>
 </ul>
 
 
