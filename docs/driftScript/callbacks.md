@@ -30,7 +30,8 @@ void on_research_complete_callback(int playerOrUnitID, string researchName,
 ```sq
 table extra = {
     bool m_bSetByScript,
-    int m_oldLevel
+    int m_oldLevel,
+    bool m_bPlayerResearch
 }
 ```
 
@@ -40,3 +41,4 @@ table extra = {
 - Note: `extra` parameter is optional
 - Must set `m_onFinishedCallbackName` via `gx_map_init_modify_player_research_props` or `gx_map_init_modify_unit_research_props` to enable this callback
 - Can also set `m_onFinishedCallbackName` via Data Editor for the specific research
+- `extra.m_bSetByScript` will be `true` if research was completed via `gx_set_player_research_level` or `gx_set_unit_research_level`
