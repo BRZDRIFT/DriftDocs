@@ -128,12 +128,17 @@ int[] gx_get_nearby_units(table params = {})
 table params = {
     int m_unitID,                           # unit_id to center search on
     float m_radius,                         # search radius around unit
+    string m_tags[],                        # Optional, Filter for unit tags
     int m_playerIDs[],                      # Optional, Filter for player_id
     int m_forceIDs[],                       # Optional, Filter for force_id
     string m_uds[],                         # Optional, Filter for certain unit types
     string m_exceptUds[],                   # Optional, ignore certain unit types
+    string m_vars[],                        # Optional, Filter for UnitVariables (gx_set_unit_var)
+    string m_exceptVars[],                  # Optional, ignore if unit var is set
     bool m_bIncludeAirUnits = true,         # Optional, Set to false if you want to exclude air units
     bool m_bIncludeGroundUnits = true,      # Optional, set to false if you want to exclude ground units
+    bool m_bIncludeCompletedUnits = true,   # Optional, include units fully constructed
+    bool m_bIncludeNotCompletedUnits = false # Optional, include units not yet fully constructed
     bool m_bIncludeKilledUnits = false,     # Optional, Set to true if you want to include killed units
     bool m_bIncludeRemovedUnits = false,    # Optional, set to true if you want to include removed units
     bool m_bIncludeProjectiles = false      # Optional, include projectiles (default: false)
@@ -153,12 +158,17 @@ int gx_get_nearby_units_count(table params = {})
 table params = {
     int m_unitID,                           # unit_id to center search on
     float m_radius,                         # search radius around unit
+    string m_tags[],                        # Optional, Filter for unit tags
     int m_playerIDs[],                      # Optional, Filter for player_id
     int m_forceIDs[],                       # Optional, Filter for force_id
-    string m_uds[],                   # Optional, Filter for certain unit types
-    string m_exceptUds[],             # Optional, ignore certain unit types
+    string m_uds[],                         # Optional, Filter for certain unit types
+    string m_exceptUds[],                   # Optional, ignore certain unit types
+    string m_vars[],                        # Optional, Filter for UnitVariables (gx_set_unit_var)
+    string m_exceptVars[],                  # Optional, ignore if unit var is set
     bool m_bIncludeAirUnits = true,         # Optional, Set to false if you want to exclude air units
     bool m_bIncludeGroundUnits = true,      # Optional, set to false if you want to exclude ground units
+    bool m_bIncludeCompletedUnits = true,   # Optional, include units fully constructed
+    bool m_bIncludeNotCompletedUnits = false # Optional, include units not yet fully constructed
     bool m_bIncludeKilledUnits = false,     # Optional, Set to true if you want to include killed units
     bool m_bIncludeRemovedUnits = false,    # Optional, set to true if you want to include removed units
     bool m_bIncludeProjectiles = false      # Optional, include projectiles (default: false)
@@ -178,8 +188,8 @@ int[] gx_get_units(table params = {})
 table params = {
     string m_locations[],                   # Optional
     string m_aabrs[],                       # Optional
-    string m_tags[],                        # Optional, Filter for unit tags
     BoundsCheck m_boundsCheck               # Default: BoundsCheck.Center
+    string m_tags[],                        # Optional, Filter for unit tags
     int m_playerIDs[],                      # Optional, Filter for player_id
     int m_forceIDs[],                       # Optional, Filter for force_id
     string m_uds[],                         # Optional, Filter for certain unit types
@@ -211,15 +221,17 @@ int gx_get_units_count(table params = {})
 table params = {
     string m_locations[],                   # Optional
     string m_aabrs[],                       # Optional
-    string m_tags[],                        # Optional, Filter for unit tags
     BoundsCheck m_boundsCheck               # Default: BoundsCheck.Center
+    string m_tags[],                        # Optional, Filter for unit tags
     int m_playerIDs[],                      # Optional, Filter for player_id
     int m_forceIDs[],                       # Optional, Filter for force_id
-    string m_uds[],                   # Optional, Filter for certain unit types
-    string m_exceptUds[],             # Optional, ignore certain unit types
+    string m_uds[],                         # Optional, Filter for certain unit types
+    string m_exceptUds[],                   # Optional, ignore certain unit types
+    string m_vars[],                        # Optional, Filter for UnitVariables (gx_set_unit_var)
+    string m_exceptVars[],                  # Optional, ignore if unit var is set
     bool m_bIncludeAirUnits = true,         # Optional, Set to false if you want to exclude air units
     bool m_bIncludeGroundUnits = true,      # Optional, set to false if you want to exclude ground units
-    bool m_bIncludeCompletedUnits = true,    # Optional, include units fully constructed
+    bool m_bIncludeCompletedUnits = true,   # Optional, include units fully constructed
     bool m_bIncludeNotCompletedUnits = false # Optional, include units not yet fully constructed
     bool m_bIncludeKilledUnits = false,     # Optional, Set to true if you want to include killed units
     bool m_bIncludeRemovedUnits = false,    # Optional, set to true if you want to include removed units
