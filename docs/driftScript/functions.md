@@ -418,18 +418,11 @@ table params = {
     int m_forceIDs[],
     bool m_bAllPlayers = false,
     bool m_bAllForces = false,
-    bool m_bKillAllUnits,           # Optional
+    bool m_bKillAllUnits            # Optional
                                     # if (m_status == VictoryStatus.Victory)
                                     #      default: false
                                     # if (m_status == VictoryStatus.Defeat)
                                     #      default: true
-    string m_img,                   # Optional, (image to show)
-    float m_imgSpeedFactor = 1,     # Optional, speed if m_img is animated gif
-    string m_sound,                 # Optional, (sound to play)
-    float m_volume = 1,             # Optional, (default: 1)
-    float m_pitch = 1,              # Optional, (default: 1)
-    ComplexColor m_color,           # Optional, ComplexColor for m_img
-    ComplexColor m_bgColor,         # Optional, Background ComplexColor
 }
 ```
 
@@ -1775,9 +1768,9 @@ table params = {
     Float2 m_pos,
     float m_radius
 }
-- Creates a nuke unit
 ```
 
+- Creates a nuke unit
 ## gx_triangle_lerp
 ```sq
 float gx_triangle_lerp(float begin, float end, float period, float x)
@@ -2183,6 +2176,23 @@ bool gx_bank_empty(string bankName, int playerID)
 
 - Must be called in `gx_sim_*` stage
 - Returns `true` if bank file is empty
+## gx_set_on_victory_props
+```sq
+void gx_set_on_victory_props(VictoryStatus type, int playerIDs([]), table params)
+```
+
+```sq
+table params = {
+    string m_img,
+    float m_imgSpeedFactor,
+    string m_sound,
+    float m_volume = 1,
+    float m_pitch = 1,
+    ComplexColor m_color,
+    ComplexColor m_bgColor
+}
+```
+
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
