@@ -404,6 +404,23 @@ table params = {
 
 - If neither `m_dir2d` nor `m_dir3d` is set, unit will be thrown in random direction
 - Only `m_dir2d` or `m_dir3d` should be set. Setting both is undefined behavior.
+## gx_set_on_victory_props
+```sq
+void gx_set_on_victory_props(VictoryStatus type, int playerIDs([]), table params)
+```
+
+```sq
+table params = {
+    string m_img,
+    float m_imgSpeedFactor,
+    string m_sound,
+    float m_volume = 1,
+    float m_pitch = 1,
+    ComplexColor m_color,
+    ComplexColor m_bgColor
+}
+```
+
 ## gx_set_victory_status
 ```sq
 void gx_set_victory_status(table params)
@@ -2176,23 +2193,6 @@ bool gx_bank_empty(string bankName, int playerID)
 
 - Must be called in `gx_sim_*` stage
 - Returns `true` if bank file is empty
-## gx_set_on_victory_props
-```sq
-void gx_set_on_victory_props(VictoryStatus type, int playerIDs([]), table params)
-```
-
-```sq
-table params = {
-    string m_img,
-    float m_imgSpeedFactor,
-    string m_sound,
-    float m_volume = 1,
-    float m_pitch = 1,
-    ComplexColor m_color,
-    ComplexColor m_bgColor
-}
-```
-
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
