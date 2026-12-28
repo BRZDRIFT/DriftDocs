@@ -227,6 +227,7 @@ class Random {
 Expr.Unary(Expr.UnaryOp op, Expr expr)                          # mixed
 Expr.Binary(Expr.BinaryOp op, Expr Expr0, Expr expr1)           # mixed
 Expr.DynVal(DynValType ty, Expr expr)                           # mixed
+Expr.DynVal(DynValType ty)                                      # mixed
 Expr.HasUnit(string unitName)                                   # bool
 Expr.HasPlayerResearch(string playerResearch, int level = 1)    # bool
 Expr.HasUnitResearch(string unitResearch, int level = 1)        # bool
