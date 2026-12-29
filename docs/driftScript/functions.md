@@ -2193,6 +2193,12 @@ bool gx_bank_empty(string bankName, int playerID)
 
 - Must be called in `gx_sim_*` stage
 - Returns `true` if bank file is empty
+## gx_is_unit_on_location
+```sq
+bool gx_is_unit_on_location(int unitID, string location)
+```
+
+
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
