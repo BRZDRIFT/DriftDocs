@@ -2195,9 +2195,13 @@ bool gx_bank_empty(string bankName, int playerID)
 - Returns `true` if bank file is empty
 ## gx_is_unit_on_location
 ```sq
-bool gx_is_unit_on_location(int unitID, string location)
+gx_is_unit_on_location (2 overloads)
 ```
 
+```sq
+bool gx_is_unit_on_location(int unitID, string location)
+bool gx_is_unit_on_location(int unitID, string locations[])
+```
 
 ## gx_callback_unit_research_gunship_starshot
 ```sq
