@@ -2203,6 +2203,8 @@ bool gx_is_unit_on_location(int unitID, string location)
 bool gx_is_unit_on_location(int unitID, string locations[])
 ```
 
+- returns `true` if unit is on `location`
+- returns `true` if unit is on at least one location in `locations`
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
