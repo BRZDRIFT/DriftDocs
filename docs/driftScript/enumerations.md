@@ -379,7 +379,8 @@ enum ExplosionEventType
 {
     Invalid = 0,
     Nuke = 1,
-    Barrel = 2
+    Barrel = 2,
+    Grenade = 3
 }
 ```
 

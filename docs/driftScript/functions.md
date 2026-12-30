@@ -1633,7 +1633,7 @@ int[] gx_decal_query(table params)
 
 ```sq
 table params = {
-    AABR m_aabrs[],         # Optional
+    AABR_float m_aabrs[],         # Optional
     string m_locations[],   # Optional
     bool m_bAll = false     # Optional, default false
 }
@@ -2205,6 +2205,21 @@ bool gx_is_unit_on_location(int unitID, string locations[])
 
 - returns `true` if unit is on `location`
 - returns `true` if unit is on at least one location in `locations`
+## gx_clear_terrain_heights
+```sq
+void gx_clear_terrain_heights(table params = {})
+```
+
+```sq
+table params = {
+    string m_locations = [],
+    AABR m_aabrs = [],
+    string m_triangleGroups = []
+}
+```
+
+- Resets all terrain vertex heights for all vertices inside `m_locations`, `m_aabrs`, and `m_triangleGroups`
+- If none of `m_locations`, `m_aabrs`, `m_triangleGroups` is set, all vertices on map will have their heights reset
 ## gx_callback_unit_research_gunship_starshot
 ```sq
 void gx_callback_unit_research_gunship_starshot(int gunshipID, string researchName, int researchLevel)
