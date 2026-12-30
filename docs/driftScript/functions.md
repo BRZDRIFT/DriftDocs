@@ -2205,6 +2205,18 @@ bool gx_is_unit_on_location(int unitID, string locations[])
 
 - returns `true` if unit is on `location`
 - returns `true` if unit is on at least one location in `locations`
+## gx_rotate_point_ccw
+```sq
+Vec2 gx_rotate_point_ccw(Vec2 pt, float theta)
+```
+
+- Rotates `Vec2 pt` point counter clockwise
+## gx_rotate_point_around_point_ccw
+```sq
+Vec2 gx_rotate_point_around_point_ccw(Vec2 pt, Vec2 centerPt, float theta)
+```
+
+- Rotates `Vec2 pt` counter clockwise around `Vec2 centerPt`
 ## gx_clear_terrain_heights
 ```sq
 void gx_clear_terrain_heights(table params = {})
